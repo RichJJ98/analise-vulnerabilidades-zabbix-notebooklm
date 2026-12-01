@@ -120,7 +120,7 @@ Sequestro de Sessão de Administrador."
 
 As falhas modernas no Zabbix concentram-se na camada de abstração de dados da API Web, escrita em PHP.
 
-**CVE-2026-23921 e CVE-2024-42327 — Raiz do Problema:**
+**CVE-2026-23921 — Raiz do Problema (`CApiService.php`):**
 
 ```
 Requisição da API
@@ -236,15 +236,23 @@ impacto na superfície de exposição corporativa.
 
 ---
 
+## 🔗 Aprofundamento Técnico (Advisory e Mitigação)
+
+Para a análise isolada de causa raiz, matriz exata de versões afetadas, metodologia de verificação controlada em laboratório e regras de detecção/hardening referentes à falha principal abordada neste caderno, consulte o repositório técnico dedicado:
+
+* **[CVE-2026-23921-Zabbix-Analysis](https://github.com/RichJJ98/CVE-2026-23921-Zabbix-Analysis)** — Análise técnica de Blind SQL Injection autenticada na API do Zabbix (`CApiService.php`).
+
+---
+
 ## 👨‍💻 Autor
 
-**Rich JJ98** — Desafio de Projeto DIO  
-*Caderno Temático NotebookLM: Segurança em Aplicações e Infraestrutura*
+**Joel de Lemos** — Pesquisador de Segurança / AppSec  
+**Selo de Pesquisa:** Rich Security Research | **Estúdio & Engenharia:** Nexora Labs
 
 ---
 
 <div align="center">
 
-*Feito com 🛡️ para o Desafio de Projeto DIO | NotebookLM + Cybersecurity*
+*Caderno temático desenvolvido originalmente como laboratório de curadoria técnica e engenharia de prompts aplicada à cibersegurança.*
 
 </div>
